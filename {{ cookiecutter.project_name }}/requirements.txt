@@ -1,2 +1,2 @@
-inmanta-dev-dependencies==2.223.0
+inmanta-dev-dependencies==2.224.0
 bumpversion==0.6.0
